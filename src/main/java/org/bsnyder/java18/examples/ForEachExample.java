@@ -1,3 +1,4 @@
+// Migrated to Java 18 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package org.bsnyder.java18.examples;
 
 import java.util.HashMap;
@@ -21,7 +22,7 @@ public class ForEachExample {
         stuff.put("J", 10);
 
         stuff.forEach((k, v) -> {
-            System.out.println("key: " + k + " value: " + v);
+            System.out.println // TODO: Consider using a logging framework like SLF4J("key: " + k + " value: " + v);
         });
     }
 }

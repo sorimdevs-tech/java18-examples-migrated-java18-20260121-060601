@@ -1,3 +1,4 @@
+// Migrated to Java 18 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package org.bsnyder.java18.examples;
 
 import java.util.Arrays;

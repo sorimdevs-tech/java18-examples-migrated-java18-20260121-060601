@@ -1,3 +1,4 @@
+// Migrated to Java 18 by Java Migration Accelerator
 package org.bsnyder.java18.examples;
 
 import java.time.*;

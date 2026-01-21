@@ -1,3 +1,4 @@
+// Migrated to Java 18 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package org.bsnyder.java18.examples;
 
 import java.util.ArrayList;
@@ -33,22 +34,22 @@ public class FunctionDemo {
         List<Integer> numbers = Arrays.asList(0,1,2,3,4,5,6,7,8,9);
 
         MyFunction<Integer, Double> integer2DoubleFunction = new MyFunction<Integer, Double>();
-        System.out.println("          Create new Double: " + integer2DoubleFunction.applyFunction(x -> new Double(x), numbers));
-        System.out.println("     Create new Double * .5: " + integer2DoubleFunction.applyFunction(x -> new Double(x * .5), numbers));
-        System.out.println("Two functions using andThen: " +
-                integer2DoubleFunction.applyFunctionAndThen(x -> new Double(x) + new Double(x), x -> new Double(x) * new Double(x), numbers));
-        System.out.println("Two functions using compose: " +
-                integer2DoubleFunction.applyFunctionCompose(x -> new Double(x) + new Double(x), x -> new Double(x) * new Double(x), numbers));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("          Create new Double: " + integer2DoubleFunction.applyFunction(x -> Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x), numbers));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("     Create new Double * .5: " + integer2DoubleFunction.applyFunction(x -> Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x * .5), numbers));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Two functions using andThen: " +
+                integer2DoubleFunction.applyFunctionAndThen(x -> Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x) + Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x), x -> Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x) * Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x), numbers));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Two functions using compose: " +
+                integer2DoubleFunction.applyFunctionCompose(x -> Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x) + Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x), x -> Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x) * Double.valueOf( // Migration: Deprecated Double constructor - Source: Java 8 → Target: Java 18x), numbers));
 
-        System.out.println("----------------------------------");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("----------------------------------");
 
         MyFunction<Integer, Float> integer2FloatFunction = new MyFunction<Integer, Float>();
-        System.out.println("           Create new Float: " + integer2FloatFunction.applyFunction(x -> new Float(x), numbers));
-        System.out.println("      Create new Float * .5: " + integer2FloatFunction.applyFunction(x -> new Float(x * .5), numbers));
-        System.out.println("Two functions using andThen: " +
-                integer2FloatFunction.applyFunctionAndThen(x -> new Float(x) + new Float(x), x -> new Float(x) * new Float(x), numbers));
-        System.out.println("Two functions using compose: " +
-                integer2FloatFunction.applyFunctionCompose(x -> new Float(x) + new Float(x), x -> new Float(x) * new Float(x), numbers));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("           Create new Float: " + integer2FloatFunction.applyFunction(x -> Float.valueOf(x), numbers));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("      Create new Float * .5: " + integer2FloatFunction.applyFunction(x -> Float.valueOf(x * .5), numbers));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Two functions using andThen: " +
+                integer2FloatFunction.applyFunctionAndThen(x -> Float.valueOf(x) + Float.valueOf(x), x -> Float.valueOf(x) * Float.valueOf(x), numbers));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Two functions using compose: " +
+                integer2FloatFunction.applyFunctionCompose(x -> Float.valueOf(x) + Float.valueOf(x), x -> Float.valueOf(x) * Float.valueOf(x), numbers));
     }
 }
 
